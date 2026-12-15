@@ -79,16 +79,16 @@ Normal 为 296 个目录名称提供 42 种图形，每种都有深浅色和展�
 
 ## 覆盖范围
 
-| 分类 | 代表内容 |
-| --- | --- |
-| 语言与前端 | Python、Go、Java、Kotlin、Rust / Ferris、Swift、C / C++ / C#、TS / JS、Vue / index.vue、JSX / TSX、HTML、CSS、Sass、Less |
-| 前端工具 | Vite、Vitest、Nuxt、Next、Svelte、Astro、Angular、Tailwind、ESLint、Prettier、npm / pnpm / Yarn / Bun、Docker、Prisma |
-| 跨端 | ArkTS / ETS、HarmonyOS 工程配置、Dart、Flutter、uni-app |
-| Python 工具链 | uv、Poetry、Ruff、pytest、tox、mypy、Jupyter、Hatch、PDM、pip、Cookiecutter / Copier、Conda、Django、FastAPI |
-| 配置 | YAML / YML 层级键值图形；`.env` 及常见环境变体的密钥图形；pyproject、requirements、constraints、setup、.python-version |
-| 后端职责 | service、repository / DAO、model / entity、schema / DTO / serializer、router / controller、dependency、auth、task / worker、migration、CRUD、config、exception、test、entry、package、utility |
-| 后端目录 | repositories、routers、tasks、alembic、core / domain、CRUD、依赖注入、`.venv`、`__pycache__` 与工具缓存 |
-| 制造业 ERP | 采购、销售、库存、仓库、生产、BOM、MRP、工单、工艺、质检、设备、维护、供应商、财务、物流、追溯等中英文名称 |
+| 分类          | 代表内容                                                                                                                                                                                      |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 语言与前端    | Python、Go、Java、Kotlin、Rust / Ferris、Swift、C / C++ / C#、TS / JS、Vue / index.vue、JSX / TSX、HTML、CSS、Sass、Less                                                                      |
+| 前端工具      | Vite、Vitest、Nuxt、Next、Svelte、Astro、Angular、Tailwind、ESLint、Prettier、npm / pnpm / Yarn / Bun、Docker、Prisma                                                                         |
+| 跨端          | ArkTS / ETS、HarmonyOS 工程配置、Dart、Flutter、uni-app                                                                                                                                       |
+| Python 工具链 | uv、Poetry、Ruff、pytest、tox、mypy、Jupyter、Hatch、PDM、pip、Cookiecutter / Copier、Conda、Django、FastAPI                                                                                  |
+| 配置          | YAML / YML 层级键值图形；`.env` 及常见环境变体的密钥图形；pyproject、requirements、constraints、setup、.python-version                                                                        |
+| 后端职责      | service、repository / DAO、model / entity、schema / DTO / serializer、router / controller、dependency、auth、task / worker、migration、CRUD、config、exception、test、entry、package、utility |
+| 后端目录      | repositories、routers、tasks、alembic、core / domain、CRUD、依赖注入、`.venv`、`__pycache__` 与工具缓存                                                                                       |
+| 制造业 ERP    | 采购、销售、库存、仓库、生产、BOM、MRP、工单、工艺、质检、设备、维护、供应商、财务、物流、追溯等中英文名称                                                                                    |
 
 Blue / Yellow 共用 **318 个 SVG、1,005 条扩展名 / 父目录规则、65,477 条精确文件名规则、702 个目录别名**。大量名称由有限的职责模板组合生成，不代表人工设计了同等数量的独立图标。
 
@@ -138,18 +138,18 @@ code --install-extension ../forge-frontend-erp-icons-1.12.0.vsix --force
 
 基于 [One Dark Pro](https://github.com/Binaryify/OneDark-Pro) 3.20.6，保留其 275 条 TextMate 语法 scope 规则与既有语言专用语义覆盖。改良集中在正文 / 注释可读性、字段红色、选择区域和提示框，而不是整体降低饱和度。
 
-| 角色 | 颜色 |
-| --- | --- |
-| 编辑器背景 | `#282C34` |
-| 正文 / 普通变量 | `#BFC7D5` |
-| 注释，不强制斜体 | `#8D95A3` |
-| 函数 / 方法 | `#61AFEF` |
-| 关键字 | `#C678DD` |
-| 字符串 | `#98C379` |
-| 类型 / 枚举类型 | `#E5C07B` |
-| 参数 / 数字 | `#D19A66` |
+| 角色              | 颜色      |
+| ----------------- | --------- |
+| 编辑器背景        | `#282C34` |
+| 正文 / 普通变量   | `#BFC7D5` |
+| 注释，不强制斜体  | `#8D95A3` |
+| 函数 / 方法       | `#61AFEF` |
+| 关键字            | `#C678DD` |
+| 字符串            | `#98C379` |
+| 类型 / 枚举类型   | `#E5C07B` |
+| 参数 / 数字       | `#D19A66` |
 | 枚举成员 / 装饰器 | `#56B6C2` |
-| 字段 / 属性 | `#E57C85` |
+| 字段 / 属性       | `#E57C85` |
 
 Python 语义规则兼顾 Pylance；未提供语义信息时由 TextMate 规则回退。语义前景色对背景通过 4.5:1 对比度检查，但这不等于所有 UI 状态都达到同一数值，也不保证所有显示器、环境光或个人视觉条件下的舒适度。
 
@@ -163,17 +163,17 @@ VS Code 原生图标主题按文件名、扩展名、语言 ID 和单级父目�
 
 项目通过常见名称组合与父目录规则覆盖，例如：
 
-| 名称 / 路径 | 图标职责 |
-| --- | --- |
-| `user_service.py`、`order_service.py` | 服务 |
-| `user_repository.py`、`tools_repos.py` | 数据访问 |
-| `tools_model.py` | 模型 |
-| `user_schema.py` | Schema / DTO |
-| `user_router.py` | 路由 |
-| `dependencies.py` | 依赖注入 |
-| `test_user_service.py` | 测试 |
-| `services/custom_name.py` | 由直接父目录识别为服务 |
-| `__init__.py` | 包入口，精确文件名优先 |
+| 名称 / 路径                            | 图标职责               |
+| -------------------------------------- | ---------------------- |
+| `user_service.py`、`order_service.py`  | 服务                   |
+| `user_repository.py`、`tools_repos.py` | 数据访问               |
+| `tools_model.py`                       | 模型                   |
+| `user_schema.py`                       | Schema / DTO           |
+| `user_router.py`                       | 路由                   |
+| `dependencies.py`                      | 依赖注入               |
+| `test_user_service.py`                 | 测试                   |
+| `services/custom_name.py`              | 由直接父目录识别为服务 |
+| `__init__.py`                          | 包入口，精确文件名优先 |
 
 自定义业务前缀未覆盖时，运行文件名索引脚本，然后重新构建并安装：
 
@@ -190,17 +190,17 @@ python3 scripts/package.py
 
 ## 开发与校验
 
-| 文件 | 用途 |
-| --- | --- |
-| `scripts/build.py` | 生成 SVG、文件映射、预览目录及扩展清单 |
-| `scripts/flat_icons.py` | 透明语言与工具图形 |
-| `scripts/python_backend.py` | Python 职责与命名规则 |
-| `scripts/generate_focus_theme.py` | 从上游 One Dark Pro 生成改良主题 |
-| `scripts/validate.py` | 资源、名称匹配、语义区分及对比度校验 |
-| `scripts/check_proportions.py` | 等比变换与文件夹轮廓校验 |
-| `scripts/preview_backend.py` | 生成代码区与后端图标的设计预览 SVG |
-| `assets/sources.json` | 图形来源与 SHA-256 |
-| `assets/upstream/` | One Dark Pro 源文件、版本和校验记录 |
+| 文件                              | 用途                                   |
+| --------------------------------- | -------------------------------------- |
+| `scripts/build.py`                | 生成 SVG、文件映射、预览目录及扩展清单 |
+| `scripts/flat_icons.py`           | 透明语言与工具图形                     |
+| `scripts/python_backend.py`       | Python 职责与命名规则                  |
+| `scripts/generate_focus_theme.py` | 从上游 One Dark Pro 生成改良主题       |
+| `scripts/validate.py`             | 资源、名称匹配、语义区分及对比度校验   |
+| `scripts/check_proportions.py`    | 等比变换与文件夹轮廓校验               |
+| `scripts/preview_backend.py`      | 生成代码区与后端图标的设计预览 SVG     |
+| `assets/sources.json`             | 图形来源与 SHA-256                     |
+| `assets/upstream/`                | One Dark Pro 源文件、版本和校验记录    |
 
 扩展仅贡献静态图标和颜色主题，没有 `main`、激活事件或后台扫描程序。单独运行的开发脚本具有各自的文件读写行为；例如构建会写入生成资源，文件名索引会读取指定项目的目录清单。此说明不覆盖 VS Code、语言服务及其他已安装扩展的行为。
 
@@ -248,13 +248,13 @@ Forge Icons 是独立第三方社区项目。除另有明确、可核实的书�
 
 ## 许可证与来源
 
-| 内容 | 说明 |
-| --- | --- |
-| 本项目原创代码与原创资源 | [LICENSE](LICENSE)，仅覆盖项目有权许可的相应内容 |
-| MDI 语义图形 | [Apache-2.0](LICENSE-APACHE-2.0.txt) 与 [第三方声明](THIRD-PARTY-NOTICES.txt) |
-| Devicon 品牌 SVG 导出 | [MIT 许可及版权声明](LICENSE-devicon.txt)，不替代品牌商标条件 |
-| Barlow Bold 字体 | [SIL OFL 1.1](LICENSE-OFL-Barlow.txt) |
-| One Dark Pro 配色基线 | [Binaryify 的 MIT 许可](LICENSE-OneDark-Pro.txt) |
+| 内容                                  | 说明                                                                                                                            |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| 本项目原创代码与原创资源              | [LICENSE](LICENSE)，仅覆盖项目有权许可的相应内容                                                                                |
+| MDI 语义图形                          | [Apache-2.0](LICENSE-APACHE-2.0.txt) 与 [第三方声明](THIRD-PARTY-NOTICES.txt)                                                   |
+| Devicon 品牌 SVG 导出                 | [MIT 许可及版权声明](LICENSE-devicon.txt)，不替代品牌商标条件                                                                   |
+| Barlow Bold 字体                      | [SIL OFL 1.1](LICENSE-OFL-Barlow.txt)                                                                                           |
+| One Dark Pro 配色基线                 | [Binaryify 的 MIT 许可](LICENSE-OneDark-Pro.txt)                                                                                |
 | Python、Kotlin、Ferris 及其他品牌素材 | [素材检查记录](ICON-LICENSE-AUDIT.md)、[第三方声明](THIRD-PARTY-NOTICES.txt)、[来源校验表](assets/sources.json)；分别适用其条件 |
 
 项目包含混合来源内容，不能把整个仓库中的全部素材一概视为本项目原创或仅受 MIT 约束。
