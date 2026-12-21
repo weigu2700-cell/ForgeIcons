@@ -231,9 +231,6 @@
     "file-html": {
       "iconPath": "../icons/file-html.svg"
     },
-    "file-http-controller": {
-      "iconPath": "../icons/file-http-controller.svg"
-    },
     "file-image": {
       "iconPath": "../icons/file-image.svg"
     },
@@ -378,9 +375,6 @@
     "file-react": {
       "iconPath": "../icons/file-react.svg"
     },
-    "file-route-split": {
-      "iconPath": "../icons/file-route-split.svg"
-    },
     "file-ruff-light": {
       "iconPath": "../icons/file-ruff-light.svg"
     },
@@ -396,17 +390,11 @@
     "file-scss": {
       "iconPath": "../icons/file-scss.svg"
     },
-    "file-service-gear": {
-      "iconPath": "../icons/file-service-gear.svg"
-    },
     "file-shell": {
       "iconPath": "../icons/file-shell.svg"
     },
     "file-sql": {
       "iconPath": "../icons/file-sql.svg"
-    },
-    "file-state-store": {
-      "iconPath": "../icons/file-state-store.svg"
     },
     "file-svelte": {
       "iconPath": "../icons/file-svelte.svg"
@@ -819,12 +807,6 @@
     "folder-root-blue": {
       "iconPath": "../icons/folder-root-blue.svg"
     },
-    "folder-root-yellow-open": {
-      "iconPath": "../icons/folder-root-yellow-open.svg"
-    },
-    "folder-root-yellow": {
-      "iconPath": "../icons/folder-root-yellow.svg"
-    },
     "folder-router-open": {
       "iconPath": "../icons/folder-router-open.svg"
     },
@@ -950,12 +932,6 @@
     },
     "folder-workorder": {
       "iconPath": "../icons/folder-workorder.svg"
-    },
-    "folder-yellow-open": {
-      "iconPath": "../icons/folder-yellow-open.svg"
-    },
-    "folder-yellow": {
-      "iconPath": "../icons/folder-yellow.svg"
     }
   },
   "file": "file-default",

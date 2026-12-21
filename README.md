@@ -127,11 +127,13 @@ Normal 为 296 个目录名称提供 42 种图形，覆盖源码、资源、测�
 python3 scripts/sync_python_names.py /path/to/your/backend
 ```
 
-脚本只枚举文件名，结果写入 `assets/python-local-names.json`。从 [构建安装包](#构建安装包) 中的 `python3 scripts/build.py` 开始重新构建，然后安装新的 VSIX。**分享安装包或提交改动前，请检查本地索引和生成的映射，避免暴露内部项目文件名。**
+脚本只枚举文件名。索引 `assets/python-local-names.json` 由 Git 忽略，但构建时仍会写入主题映射。从 [构建安装包](#构建安装包) 中的 `python3 scripts/build.py` 开始重新构建，然后安装新的 VSIX。**分享安装包或提交改动前，请检查本地索引和生成的映射，避免暴露内部项目文件名。**
 
 | 要调整的内容 | 源文件 |
 | --- | --- |
-| 文件名、复合扩展名和主题生成 | [build.py](scripts/build.py) |
+| 通用文件类型与目录别名 | [file_types.py](scripts/file_types.py) · [folder_types.py](scripts/folder_types.py) |
+| 业务文件名与复合扩展名 | [catalog.py](scripts/catalog.py) · [rules.py](scripts/rules.py) |
+| Normal 的语言与配置覆盖 | [normal_theme.py](scripts/normal_theme.py) |
 | 语言和工具图形 | [flat_icons.py](scripts/flat_icons.py) |
 | Normal 文件夹 | [normal_folders.py](scripts/normal_folders.py) |
 | Python 文件职责 | [python_backend.py](scripts/python_backend.py) |
@@ -139,6 +141,17 @@ python3 scripts/sync_python_names.py /path/to/your/backend
 在本地浏览器打开 [preview.html](preview.html) 可以搜索图标并切换深浅背景。GitHub 的文件页只显示 HTML 源码。
 
 </details>
+
+## 项目维护
+
+修改图标或规则后，在仓库根目录执行以下命令。测试会在临时目录中从零构建，检查生成结果、素材校验值、文件匹配和打包完整性。
+
+```sh
+python3 scripts/build.py
+python3 -m unittest discover -s tests -v
+```
+
+[维护指南](CONTRIBUTING.md) 介绍源码与生成文件的边界、如何增加图标，以及如何使用 Ruff 统一格式。
 
 ## 素材与许可
 

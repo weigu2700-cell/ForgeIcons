@@ -66,21 +66,6 @@
     "angular-directive": {
       "iconPath": "../assets/material-icon-theme/icons/angular-directive.clone.svg"
     },
-    "angular-guard": {
-      "iconPath": "../assets/material-icon-theme/icons/angular-guard.clone.svg"
-    },
-    "angular-interceptor": {
-      "iconPath": "../assets/material-icon-theme/icons/angular-interceptor.clone.svg"
-    },
-    "angular-pipe": {
-      "iconPath": "../assets/material-icon-theme/icons/angular-pipe.clone.svg"
-    },
-    "angular-resolver": {
-      "iconPath": "../assets/material-icon-theme/icons/angular-resolver.clone.svg"
-    },
-    "angular-service": {
-      "iconPath": "../assets/material-icon-theme/icons/angular-service.clone.svg"
-    },
     "antlr": {
       "iconPath": "../assets/material-icon-theme/icons/antlr.svg"
     },
@@ -113,9 +98,6 @@
     },
     "assembly": {
       "iconPath": "../assets/material-icon-theme/icons/assembly.svg"
-    },
-    "astro": {
-      "iconPath": "../icons/file-astro.svg"
     },
     "astro-config": {
       "iconPath": "../assets/material-icon-theme/icons/astro-config.svg"
@@ -249,9 +231,6 @@
     "bun_light": {
       "iconPath": "../assets/material-icon-theme/icons/bun_light.svg"
     },
-    "c": {
-      "iconPath": "../icons/file-c.svg"
-    },
     "c3": {
       "iconPath": "../assets/material-icon-theme/icons/c3.svg"
     },
@@ -375,9 +354,6 @@
     "conduct": {
       "iconPath": "../assets/material-icon-theme/icons/conduct.svg"
     },
-    "console": {
-      "iconPath": "../icons/file-shell.svg"
-    },
     "container": {
       "iconPath": "../assets/material-icon-theme/icons/container.clone.svg"
     },
@@ -390,17 +366,11 @@
     "contributing": {
       "iconPath": "../assets/material-icon-theme/icons/contributing.svg"
     },
-    "controller": {
-      "iconPath": "../assets/material-icon-theme/icons/controller.svg"
-    },
     "copilot": {
       "iconPath": "../assets/material-icon-theme/icons/copilot.svg"
     },
     "copilot_light": {
       "iconPath": "../assets/material-icon-theme/icons/copilot_light.svg"
-    },
-    "cpp": {
-      "iconPath": "../icons/file-cpp.svg"
     },
     "craco": {
       "iconPath": "../assets/material-icon-theme/icons/craco.svg"
@@ -413,12 +383,6 @@
     },
     "crystal_light": {
       "iconPath": "../assets/material-icon-theme/icons/crystal_light.svg"
-    },
-    "csharp": {
-      "iconPath": "../icons/file-csharp.svg"
-    },
-    "css": {
-      "iconPath": "../icons/file-css.svg"
     },
     "css-map": {
       "iconPath": "../assets/material-icon-theme/icons/css-map.svg"
@@ -443,9 +407,6 @@
     },
     "d": {
       "iconPath": "../assets/material-icon-theme/icons/d.svg"
-    },
-    "dart": {
-      "iconPath": "../icons/file-dart.svg"
     },
     "dart_generated": {
       "iconPath": "../assets/material-icon-theme/icons/dart_generated.svg"
@@ -488,9 +449,6 @@
     },
     "dll": {
       "iconPath": "../assets/material-icon-theme/icons/dll.svg"
-    },
-    "docker": {
-      "iconPath": "../icons/file-docker.svg"
     },
     "doctex": {
       "iconPath": "../assets/material-icon-theme/icons/doctex.clone.svg"
@@ -654,9 +612,6 @@
     "gnuplot": {
       "iconPath": "../assets/material-icon-theme/icons/gnuplot.svg"
     },
-    "go": {
-      "iconPath": "../icons/file-go.svg"
-    },
     "go-mod": {
       "iconPath": "../assets/material-icon-theme/icons/go-mod.svg"
     },
@@ -681,9 +636,6 @@
     "graphcool": {
       "iconPath": "../assets/material-icon-theme/icons/graphcool.svg"
     },
-    "graphql": {
-      "iconPath": "../icons/file-graphql.svg"
-    },
     "gridsome": {
       "iconPath": "../assets/material-icon-theme/icons/gridsome.svg"
     },
@@ -695,9 +647,6 @@
     },
     "gulp": {
       "iconPath": "../assets/material-icon-theme/icons/gulp.svg"
-    },
-    "h": {
-      "iconPath": "../icons/file-c.svg"
     },
     "hack": {
       "iconPath": "../assets/material-icon-theme/icons/hack.svg"
@@ -759,12 +708,6 @@
     "hosts_light": {
       "iconPath": "../assets/material-icon-theme/icons/hosts_light.svg"
     },
-    "hpp": {
-      "iconPath": "../icons/file-cpp.svg"
-    },
-    "html": {
-      "iconPath": "../icons/file-html.svg"
-    },
     "http": {
       "iconPath": "../assets/material-icon-theme/icons/http.svg"
     },
@@ -807,17 +750,8 @@
     "istanbul": {
       "iconPath": "../assets/material-icon-theme/icons/istanbul.svg"
     },
-    "jar": {
-      "iconPath": "../icons/file-java.svg"
-    },
-    "java": {
-      "iconPath": "../icons/file-java.svg"
-    },
     "javaclass": {
       "iconPath": "../assets/material-icon-theme/icons/javaclass.svg"
-    },
-    "javascript": {
-      "iconPath": "../icons/file-javascript.svg"
     },
     "javascript-map": {
       "iconPath": "../assets/material-icon-theme/icons/javascript-map.svg"
@@ -833,15 +767,6 @@
     },
     "jinja_light": {
       "iconPath": "../assets/material-icon-theme/icons/jinja_light.svg"
-    },
-    "jsconfig": {
-      "iconPath": "../assets/material-icon-theme/icons/jsconfig.svg"
-    },
-    "json": {
-      "iconPath": "../assets/material-icon-theme/icons/json.svg"
-    },
-    "json_schema": {
-      "iconPath": "../assets/material-icon-theme/icons/json_schema.svg"
     },
     "jsr": {
       "iconPath": "../assets/material-icon-theme/icons/jsr.svg"
@@ -879,9 +804,6 @@
     "knip": {
       "iconPath": "../assets/material-icon-theme/icons/knip.svg"
     },
-    "kotlin": {
-      "iconPath": "../icons/file-kotlin.svg"
-    },
     "kubernetes": {
       "iconPath": "../assets/material-icon-theme/icons/kubernetes.svg"
     },
@@ -918,9 +840,6 @@
     "lerna": {
       "iconPath": "../assets/material-icon-theme/icons/lerna.svg"
     },
-    "less": {
-      "iconPath": "../icons/file-less.svg"
-    },
     "liara": {
       "iconPath": "../assets/material-icon-theme/icons/liara.svg"
     },
@@ -947,9 +866,6 @@
     },
     "livescript": {
       "iconPath": "../assets/material-icon-theme/icons/livescript.svg"
-    },
-    "lock": {
-      "iconPath": "../assets/material-icon-theme/icons/lock.svg"
     },
     "log": {
       "iconPath": "../assets/material-icon-theme/icons/log.svg"
@@ -1076,9 +992,6 @@
     },
     "netlify_light": {
       "iconPath": "../assets/material-icon-theme/icons/netlify_light.svg"
-    },
-    "next": {
-      "iconPath": "../assets/material-icon-theme/icons/next.svg"
     },
     "next_light": {
       "iconPath": "../assets/material-icon-theme/icons/next_light.svg"
@@ -1251,17 +1164,11 @@
     "powerpoint": {
       "iconPath": "../assets/material-icon-theme/icons/powerpoint.svg"
     },
-    "powershell": {
-      "iconPath": "../icons/file-shell.svg"
-    },
     "pre-commit": {
       "iconPath": "../assets/material-icon-theme/icons/pre-commit.svg"
     },
     "prettier": {
       "iconPath": "../assets/material-icon-theme/icons/prettier.svg"
-    },
-    "prisma": {
-      "iconPath": "../icons/file-prisma.svg"
     },
     "processing": {
       "iconPath": "../assets/material-icon-theme/icons/processing.svg"
@@ -1289,9 +1196,6 @@
     },
     "purescript": {
       "iconPath": "../assets/material-icon-theme/icons/purescript.svg"
-    },
-    "python": {
-      "iconPath": "../icons/file-python.svg"
     },
     "python-misc": {
       "iconPath": "../assets/material-icon-theme/icons/python-misc.svg"
@@ -1328,12 +1232,6 @@
     },
     "rc": {
       "iconPath": "../assets/material-icon-theme/icons/rc.svg"
-    },
-    "react": {
-      "iconPath": "../icons/file-react.svg"
-    },
-    "react_ts": {
-      "iconPath": "../icons/file-react-ts.svg"
     },
     "readme": {
       "iconPath": "../assets/material-icon-theme/icons/readme.svg"
@@ -1419,9 +1317,6 @@
     "ruff": {
       "iconPath": "../assets/material-icon-theme/icons/ruff.svg"
     },
-    "rust": {
-      "iconPath": "../icons/file-rust.svg"
-    },
     "salesforce": {
       "iconPath": "../assets/material-icon-theme/icons/salesforce.svg"
     },
@@ -1433,9 +1328,6 @@
     },
     "sas": {
       "iconPath": "../assets/material-icon-theme/icons/sas.svg"
-    },
-    "sass": {
-      "iconPath": "../icons/file-scss.svg"
     },
     "sbt": {
       "iconPath": "../assets/material-icon-theme/icons/sbt.svg"
@@ -1475,9 +1367,6 @@
     },
     "serverless": {
       "iconPath": "../assets/material-icon-theme/icons/serverless.svg"
-    },
-    "settings": {
-      "iconPath": "../assets/material-icon-theme/icons/settings.svg"
     },
     "shader": {
       "iconPath": "../assets/material-icon-theme/icons/shader.svg"
@@ -1587,9 +1476,6 @@
     "supabase": {
       "iconPath": "../assets/material-icon-theme/icons/supabase.svg"
     },
-    "svelte": {
-      "iconPath": "../icons/file-svelte.svg"
-    },
     "svelte_js": {
       "iconPath": "../assets/material-icon-theme/icons/svelte_js.clone.svg"
     },
@@ -1613,9 +1499,6 @@
     },
     "swc": {
       "iconPath": "../assets/material-icon-theme/icons/swc.svg"
-    },
-    "swift": {
-      "iconPath": "../icons/file-swift.svg"
     },
     "syncpack": {
       "iconPath": "../assets/material-icon-theme/icons/syncpack.svg"
@@ -1659,15 +1542,6 @@
     "terraform": {
       "iconPath": "../assets/material-icon-theme/icons/terraform.svg"
     },
-    "test-js": {
-      "iconPath": "../assets/material-icon-theme/icons/test-js.svg"
-    },
-    "test-jsx": {
-      "iconPath": "../assets/material-icon-theme/icons/test-jsx.svg"
-    },
-    "test-ts": {
-      "iconPath": "../assets/material-icon-theme/icons/test-ts.svg"
-    },
     "tex": {
       "iconPath": "../assets/material-icon-theme/icons/tex.svg"
     },
@@ -1695,12 +1569,6 @@
     "todo": {
       "iconPath": "../assets/material-icon-theme/icons/todo.svg"
     },
-    "toml": {
-      "iconPath": "../assets/material-icon-theme/icons/toml.svg"
-    },
-    "toml_light": {
-      "iconPath": "../assets/material-icon-theme/icons/toml_light.svg"
-    },
     "toon": {
       "iconPath": "../assets/material-icon-theme/icons/toon.svg"
     },
@@ -1713,9 +1581,6 @@
     "trigger": {
       "iconPath": "../assets/material-icon-theme/icons/trigger.svg"
     },
-    "tsconfig": {
-      "iconPath": "../assets/material-icon-theme/icons/tsconfig.svg"
-    },
     "tsdoc": {
       "iconPath": "../assets/material-icon-theme/icons/tsdoc.svg"
     },
@@ -1724,9 +1589,6 @@
     },
     "tsil": {
       "iconPath": "../assets/material-icon-theme/icons/tsil.svg"
-    },
-    "tune": {
-      "iconPath": "../assets/material-icon-theme/icons/tune.svg"
     },
     "turborepo": {
       "iconPath": "../assets/material-icon-theme/icons/turborepo.svg"
@@ -1742,12 +1604,6 @@
     },
     "typedoc": {
       "iconPath": "../assets/material-icon-theme/icons/typedoc.svg"
-    },
-    "typescript": {
-      "iconPath": "../icons/file-typescript.svg"
-    },
-    "typescript-def": {
-      "iconPath": "../icons/file-declaration.svg"
     },
     "typst": {
       "iconPath": "../assets/material-icon-theme/icons/typst.svg"
@@ -1833,9 +1689,6 @@
     "virtual": {
       "iconPath": "../assets/material-icon-theme/icons/virtual.svg"
     },
-    "visualstudio": {
-      "iconPath": "../icons/file-csharp.svg"
-    },
     "vite": {
       "iconPath": "../assets/material-icon-theme/icons/vite.svg"
     },
@@ -1847,9 +1700,6 @@
     },
     "vscode": {
       "iconPath": "../assets/material-icon-theme/icons/vscode.svg"
-    },
-    "vue": {
-      "iconPath": "../icons/file-vue.svg"
     },
     "vue-config": {
       "iconPath": "../assets/material-icon-theme/icons/vue-config.svg"
@@ -1911,12 +1761,6 @@
     "xmake": {
       "iconPath": "../assets/material-icon-theme/icons/xmake.svg"
     },
-    "xml": {
-      "iconPath": "../assets/material-icon-theme/icons/xml.svg"
-    },
-    "yaml": {
-      "iconPath": "../assets/material-icon-theme/icons/yaml.svg"
-    },
     "yang": {
       "iconPath": "../assets/material-icon-theme/icons/yang.svg"
     },
@@ -1944,6 +1788,9 @@
     "folder-blue-open": {
       "iconPath": "../icons/folder-blue-open.svg"
     },
+    "docker": {
+      "iconPath": "../icons/file-docker.svg"
+    },
     "docker-light": {
       "iconPath": "../icons/file-docker-light.svg"
     },
@@ -1952,6 +1799,9 @@
     },
     "file-javascript": {
       "iconPath": "../icons/file-javascript.svg"
+    },
+    "typescript-def": {
+      "iconPath": "../icons/file-declaration.svg"
     },
     "file-declaration": {
       "iconPath": "../icons/file-declaration.svg"
@@ -1962,11 +1812,17 @@
     "file-react-ts": {
       "iconPath": "../icons/file-react-ts.svg"
     },
+    "vue": {
+      "iconPath": "../icons/file-vue.svg"
+    },
     "file-vue": {
       "iconPath": "../icons/file-vue.svg"
     },
     "file-vue-index": {
       "iconPath": "../icons/file-vue-index.svg"
+    },
+    "html": {
+      "iconPath": "../icons/file-html.svg"
     },
     "file-html": {
       "iconPath": "../icons/file-html.svg"
@@ -1983,6 +1839,9 @@
     "file-arkts": {
       "iconPath": "../icons/file-arkts.svg"
     },
+    "dart": {
+      "iconPath": "../icons/file-dart.svg"
+    },
     "file-dart": {
       "iconPath": "../icons/file-dart.svg"
     },
@@ -1992,8 +1851,14 @@
     "file-harmony": {
       "iconPath": "../icons/file-harmony.svg"
     },
+    "prisma": {
+      "iconPath": "../icons/file-prisma.svg"
+    },
     "file-prisma": {
       "iconPath": "../icons/file-prisma.svg"
+    },
+    "graphql": {
+      "iconPath": "../icons/file-graphql.svg"
     },
     "file-graphql": {
       "iconPath": "../icons/file-graphql.svg"
@@ -2010,6 +1875,9 @@
     "file-next": {
       "iconPath": "../icons/file-next.svg"
     },
+    "svelte": {
+      "iconPath": "../icons/file-svelte.svg"
+    },
     "file-svelte": {
       "iconPath": "../icons/file-svelte.svg"
     },
@@ -2022,11 +1890,23 @@
     "file-angular": {
       "iconPath": "../icons/file-angular.svg"
     },
+    "console": {
+      "iconPath": "../icons/file-shell.svg"
+    },
+    "powershell": {
+      "iconPath": "../icons/file-shell.svg"
+    },
     "file-shell": {
       "iconPath": "../icons/file-shell.svg"
     },
+    "python": {
+      "iconPath": "../icons/file-python.svg"
+    },
     "file-python": {
       "iconPath": "../icons/file-python.svg"
+    },
+    "java": {
+      "iconPath": "../icons/file-java.svg"
     },
     "file-java": {
       "iconPath": "../icons/file-java.svg"
@@ -2034,11 +1914,17 @@
     "file-kotlin": {
       "iconPath": "../icons/file-kotlin.svg"
     },
+    "swift": {
+      "iconPath": "../icons/file-swift.svg"
+    },
     "file-swift": {
       "iconPath": "../icons/file-swift.svg"
     },
     "file-go": {
       "iconPath": "../icons/file-go.svg"
+    },
+    "rust": {
+      "iconPath": "../icons/file-rust.svg"
     },
     "file-rust-light": {
       "iconPath": "../icons/file-rust-light.svg"
@@ -2046,11 +1932,26 @@
     "file-rust": {
       "iconPath": "../icons/file-rust.svg"
     },
+    "c": {
+      "iconPath": "../icons/file-c.svg"
+    },
     "file-c": {
       "iconPath": "../icons/file-c.svg"
     },
+    "cpp": {
+      "iconPath": "../icons/file-cpp.svg"
+    },
+    "hpp": {
+      "iconPath": "../icons/file-cpp.svg"
+    },
     "file-cpp": {
       "iconPath": "../icons/file-cpp.svg"
+    },
+    "csharp": {
+      "iconPath": "../icons/file-csharp.svg"
+    },
+    "visualstudio": {
+      "iconPath": "../icons/file-csharp.svg"
     },
     "file-csharp": {
       "iconPath": "../icons/file-csharp.svg"
@@ -2063,6 +1964,9 @@
     },
     "file-fastapi": {
       "iconPath": "../icons/file-fastapi.svg"
+    },
+    "javascript": {
+      "iconPath": "../icons/file-javascript.svg"
     },
     "normal-api": {
       "iconPath": "../assets/normal/api.svg"

@@ -46,7 +46,7 @@ Language file icons and lettering (VS Code 1.5.0)
 ------------------------------------------------
 Python logos: Python Software Foundation. The current file icon is a
 project-drawn flat blue and yellow interpretation of the Python emblem.
-Original reference artwork is retained in the source tree.
+Reference artwork is not bundled.
 https://www.python.org/community/logos/
 https://www.python.org/psf/trademarks/
 Python and the Python logos are trademarks or registered trademarks of the
@@ -67,7 +67,7 @@ Rust and the Rust logo are trademarks of the Rust Foundation. Used to identify
 Rust files only. No affiliation with or endorsement by the Rust Foundation
 or the Rust Project is implied.
 
-Archived source only, unused in the theme:
+Historical credit (artwork removed):
 Ferris the Rustacean (Flat), by Karen Rustad Tölva. The author waives copyright
 and related or neighboring rights to Ferris to the extent possible under law.
 https://rustacean.net/

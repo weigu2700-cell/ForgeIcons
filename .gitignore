@@ -16,3 +16,7 @@ venv/
 *.vsix
 dist/
 build/
+
+# Optional project-specific Python filenames and development caches
+/assets/python-local-names.json
+.ruff_cache/

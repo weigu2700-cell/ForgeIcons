@@ -2,12 +2,6 @@
   "checked": "2026-11-06",
   "assets": [
     {
-      "file": "logos/python.svg",
-      "source": "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg",
-      "terms": "PSF trademark policy",
-      "sha256": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f"
-    },
-    {
       "file": "logos/kotlin.svg",
       "source": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin-logos.zip",
       "terms": "Kotlin Foundation guidelines III: source-file identifier",
@@ -18,12 +12,6 @@
       "source": "https://raw.githubusercontent.com/rust-lang/rust-artwork/master/logo/rust-logo-single-path.svg",
       "terms": "Rust Foundation, CC BY 4.0. Trademark policy https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/",
       "sha256": "840941e53f1f3ae8acbdbf41df54f02f8da55ce6bdb08ce68c9ceb11263fe3b3"
-    },
-    {
-      "file": "logos/ferris.svg",
-      "source": "https://rustacean.net/assets/rustacean-flat-noshadow.svg",
-      "terms": "Author public-domain dedication",
-      "sha256": "2bb0ad704e8c7a97bd54a1da2ad9a6feac46048762475888ddad5cc41e3b49b8"
     },
     {
       "file": "fonts/Barlow-Bold.ttf",
@@ -54,12 +42,6 @@
       "source": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logo.svg",
       "terms": "Upstream brand artwork; local personal file-type identification. Devicon exports: MIT (LICENSE-devicon.txt); trademarks remain with respective owners.",
       "sha256": "87df40b8fbb4afb4d720b517c369f7e5f23fb818efc62ad581cb734765c54e1a"
-    },
-    {
-      "file": "logos/java.svg",
-      "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
-      "terms": "Upstream brand artwork; local personal file-type identification. Devicon exports: MIT (LICENSE-devicon.txt); trademarks remain with respective owners.",
-      "sha256": "7582e518a9c02425f97155e5a3bd39d1a3a7d421b78caf9c8df7443dad3edc5d"
     },
     {
       "file": "logos/html.svg",

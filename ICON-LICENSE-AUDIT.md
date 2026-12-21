@@ -1,4 +1,8 @@
-# Rust 文件标识
+# 当前素材清单
+
+当前随源码保留的上游图稿及字体见 [assets/sources.json](assets/sources.json)。Python 和 Java 使用项目中的扁平图形，旧参考文件和 Ferris 源图已移除。下方版本记录仅描述对应历史版本。
+
+## Rust 文件标识
 
 本次将 Rust 文件标识从 Ferris 切换为 [Rust Foundation 的齿轮 R](https://github.com/rust-lang/rust-artwork/blob/master/logo/rust-logo-single-path.svg)。保留原路径，等比缩放并留透明边距，深色界面使用白色，浅色界面使用黑色。历史版本中的 Ferris 记录保留。
 
@@ -24,7 +28,7 @@ Forge One Dark Refined 基于 One Dark Pro 3.20.6 的 MIT 主题文件改良。�
 
 - Python、Go、Vue、Kotlin、uv、Ruff、Svelte、Sass 等采用官方素材作为文件标识；去掉插件额外的底板，保持路径等比。
 - React、TypeScript、JavaScript、Dart、Flutter、C / C++ / C#、Swift、前端工具等使用 Devicon 提供的品牌 SVG 导出，随包保留其 MIT 许可。版权许可不转移各品牌商标权；这些品牌并未为插件背书。
-- Java 为本项目针对 16px 绘制的简化实体咖啡杯：红色蒸汽、蓝色杯身，参考语言的咖啡意象。不是 Oracle 原始 Logo 文件。下载的 Devicon Java 素材只作为参考保存在 assets。
+- Java 为本项目针对 16px 绘制的简化实体咖啡杯：红色蒸汽、蓝色杯身，参考语言的咖啡意象。不是 Oracle 原始 Logo 文件。旧版参考文件已移除。
 - Python master 中单独的投影椭圆已移除，保留蓝黄双蛇路径与渐变。TS / JS / Swift 等标志自身的色块保留，并未再加一层圆角背景。
 - 新增 Python 项目、依赖、构建、版本、pip、tox、mypy、Jupyter、Django、FastAPI、PDM、Hatch、Cookiecutter / Copier、Conda 的简化填充标识。未把手绘简化标识标称为品牌官方素材。
 - 浅色主题的 Ruff 使用深橄榄色；Astro、Nuxt、pnpm 提供对比度变体，几何保持一致。
