@@ -931,17 +931,17 @@ normal['hidesExplorerArrows'] = False
 
 package = {
     'name': 'forge-frontend-erp-icons',
-    'displayName': 'Forge Icons · Frontend & ERP',
+    'displayName': 'Forge Icons',
     'description': (
-        'Transparent language file icons and semantic manufacturing ERP folders. '
-        'Blue, yellow and Material-based Normal variants. 前端与制造业 ERP 图标主题。'
+        'File and folder icons for VS Code, with optional light and dark color themes. '
+        'VS Code 文件与文件夹图标主题，覆盖多种编程语言、开发工具和项目配置，可搭配深色或浅色编辑器主题。'
     ),
     'version': '1.12.0',
     'publisher': 'guwei-local',
     'engines': {'vscode': '^1.80.0'},
     'categories': ['Themes'],
     'keywords': [
-        'icons', 'frontend', 'erp', 'vue', 'react', 'arkts', 'flutter',
+        'icons', 'file icons', 'folder icons', 'icon theme', 'color theme',
     ],
     'license': 'SEE LICENSE IN THIRD-PARTY-NOTICES.txt',
     'icon': 'assets/brand/logo.png',

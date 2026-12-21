@@ -20,7 +20,7 @@ manifest = (
     f'<DisplayName>{escape(p["displayName"])}</DisplayName>'
     f'<Description xml:space="preserve">{escape(p["description"])}</Description>'
     f'<Icon>extension/{p["icon"]}</Icon>'
-    '<Tags>icons,frontend,erp,vue,react,flutter</Tags>'
+    f'<Tags>{escape(",".join(p["keywords"]))}</Tags>'
     '<Categories>Themes</Categories>'
     '<GalleryFlags>Public</GalleryFlags>'
     '<Properties>'
