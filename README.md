@@ -1,10 +1,18 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/header-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/header-light.png">
+    <img src="assets/brand/header-light.png" alt="Forge Icons · VS Code 文件图标与配色主题" width="100%">
+  </picture>
+</p>
+
 # Forge Icons · Frontend, Python & ERP
 
 为 VS Code 提供透明语言图标、Python 后端职责图标、Layered 业务目录，以及基于 One Dark Pro 改良的代码配色。
 
 [![Version](https://img.shields.io/badge/version-1.12.0-blue.svg)](package.json)
 [![VS Code](https://img.shields.io/badge/VS%20Code-%5E1.80.0-007ACC.svg)](https://code.visualstudio.com/)
-[![Icons](https://img.shields.io/badge/icons-535%20SVG-orange.svg)](#新版预览)
+[![Icons](https://img.shields.io/badge/icons-536%20SVG-orange.svg)](#新版预览)
 [![License](https://img.shields.io/badge/license-see%20notices-lightgrey.svg)](THIRD-PARTY-NOTICES.txt)
 
 > **独立第三方项目，非任何技术品牌的官方产品。** 原创代码、第三方图形、商标、字体与衍生配色分别适用各自条件。下载、个人使用或免责声明本身均不构成第三方授权；使用和再分发前请阅读[完整免责声明](#免责声明)、[第三方声明](THIRD-PARTY-NOTICES.txt)与[素材检查记录](ICON-LICENSE-AUDIT.md)。
@@ -81,7 +89,7 @@ Normal 为 296 个目录名称提供 42 种图形，每种都有深浅色和展�
 
 | 分类          | 代表内容                                                                                                                                                                                      |
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 语言与前端    | Python、Go、Java、Kotlin、Rust / Ferris、Swift、C / C++ / C#、TS / JS、Vue / index.vue、JSX / TSX、HTML、CSS、Sass、Less                                                                      |
+| 语言与前端    | Python、Go、Java、Kotlin、Rust / 齿轮 R、Swift、C / C++ / C#、TS / JS、Vue / index.vue、JSX / TSX、HTML、CSS、Sass、Less                                                                      |
 | 前端工具      | Vite、Vitest、Nuxt、Next、Svelte、Astro、Angular、Tailwind、ESLint、Prettier、npm / pnpm / Yarn / Bun、Docker、Prisma                                                                         |
 | 跨端          | ArkTS / ETS、HarmonyOS 工程配置、Dart、Flutter、uni-app                                                                                                                                       |
 | Python 工具链 | uv、Poetry、Ruff、pytest、tox、mypy、Jupyter、Hatch、PDM、pip、Cookiecutter / Copier、Conda、Django、FastAPI                                                                                  |
@@ -90,7 +98,7 @@ Normal 为 296 个目录名称提供 42 种图形，每种都有深浅色和展�
 | 后端目录      | repositories、routers、tasks、alembic、core / domain、CRUD、依赖注入、`.venv`、`__pycache__` 与工具缓存                                                                                       |
 | 制造业 ERP    | 采购、销售、库存、仓库、生产、BOM、MRP、工单、工艺、质检、设备、维护、供应商、财务、物流、追溯等中英文名称                                                                                    |
 
-Blue / Yellow 共用 **318 个 SVG、1,005 条扩展名 / 父目录规则、65,477 条精确文件名规则、702 个目录别名**。大量名称由有限的职责模板组合生成，不代表人工设计了同等数量的独立图标。
+Blue / Yellow 共用 **319 个 SVG、1,005 条扩展名 / 父目录规则、65,477 条精确文件名规则、702 个目录别名**。大量名称由有限的职责模板组合生成，不代表人工设计了同等数量的独立图标。
 
 文件图标保持 24 × 24 画布、等比缩放和安全留白。文件夹继续采用 Layered 结构；语言标志的长宽比保持原样，不强行拉伸成方形。
 
@@ -255,7 +263,7 @@ Forge Icons 是独立第三方社区项目。除另有明确、可核实的书�
 | Devicon 品牌 SVG 导出                 | [MIT 许可及版权声明](LICENSE-devicon.txt)，不替代品牌商标条件                                                                   |
 | Barlow Bold 字体                      | [SIL OFL 1.1](LICENSE-OFL-Barlow.txt)                                                                                           |
 | One Dark Pro 配色基线                 | [Binaryify 的 MIT 许可](LICENSE-OneDark-Pro.txt)                                                                                |
-| Python、Kotlin、Ferris 及其他品牌素材 | [素材检查记录](ICON-LICENSE-AUDIT.md)、[第三方声明](THIRD-PARTY-NOTICES.txt)、[来源校验表](assets/sources.json)；分别适用其条件 |
+| Python、Kotlin、Rust 及其他品牌素材 | [素材检查记录](ICON-LICENSE-AUDIT.md)、[第三方声明](THIRD-PARTY-NOTICES.txt)、[来源校验表](assets/sources.json)；分别适用其条件 |
 
 项目包含混合来源内容，不能把整个仓库中的全部素材一概视为本项目原创或仅受 MIT 约束。
 

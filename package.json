@@ -20,6 +20,7 @@
     "flutter"
   ],
   "license": "SEE LICENSE IN THIRD-PARTY-NOTICES.txt",
+  "icon": "assets/brand/logo.png",
   "contributes": {
     "themes": [
       {

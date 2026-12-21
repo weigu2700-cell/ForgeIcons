@@ -1,3 +1,11 @@
+# Rust 文件标识
+
+本次将 Rust 文件标识从 Ferris 切换为 [Rust Foundation 的齿轮 R](https://github.com/rust-lang/rust-artwork/blob/master/logo/rust-logo-single-path.svg)。保留原路径，等比缩放并留透明边距，深色界面使用白色，浅色界面使用黑色。历史版本中的 Ferris 记录保留。
+
+图稿适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，署名及修改说明见 THIRD-PARTY-NOTICES.txt。商标另受 [Rust Foundation 政策](https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/)约束。仅用作文件标识，项目与 Rust Foundation 和 Rust Project 无隶属或背书关系。商标的商业推广用途需要另行核查。
+
+---
+
 # 1.7.1 配色来源
 
 Forge One Dark Refined 基于 One Dark Pro 3.20.6 的 MIT 主题文件改良。完整保留 Binaryify 版权声明及 MIT 许可，见 LICENSE-OneDark-Pro.txt。assets/upstream/ 保留源文件和 SHA-256。本版本的配色来源不同于下方 1.7.0 的原创 Focus 历史记录。

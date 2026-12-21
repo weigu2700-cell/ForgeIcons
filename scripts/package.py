@@ -19,6 +19,7 @@ manifest = (
     f'Publisher="{p["publisher"]}"/>'
     f'<DisplayName>{escape(p["displayName"])}</DisplayName>'
     f'<Description xml:space="preserve">{escape(p["description"])}</Description>'
+    f'<Icon>extension/{p["icon"]}</Icon>'
     '<Tags>icons,frontend,erp,vue,react,flutter</Tags>'
     '<Categories>Themes</Categories>'
     '<GalleryFlags>Public</GalleryFlags>'
@@ -44,6 +45,8 @@ manifest = (
     'Path="extension/README.md" Addressable="true"/>'
     '<Asset Type="Microsoft.VisualStudio.Services.Content.License" '
     'Path="extension/LICENSE" Addressable="true"/>'
+    '<Asset Type="Microsoft.VisualStudio.Services.Icons.Default" '
+    f'Path="extension/{p["icon"]}" Addressable="true"/>'
     '</Assets>'
     '</PackageManifest>'
 )
@@ -54,6 +57,7 @@ types = (
     '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
     '<Default Extension="json" ContentType="application/json"/>'
     '<Default Extension="svg" ContentType="image/svg+xml"/>'
+    '<Default Extension="png" ContentType="image/png"/>'
     '<Default Extension="md" ContentType="text/markdown"/>'
     '<Default Extension="vsixmanifest" ContentType="text/xml"/>'
     '<Default Extension="txt" ContentType="text/plain"/>'
@@ -83,6 +87,8 @@ with zipfile.ZipFile(output, 'w', zipfile.ZIP_DEFLATED) as z:
     for folder in ('assets/normal', 'assets/normal-light', 'assets/normal-folders'):
         for f in sorted((ROOT / folder).glob('*.svg')):
             z.write(f, 'extension/' + str(f.relative_to(ROOT)))
+    for f in sorted((ROOT / 'assets/brand').glob('*.png')):
+        z.write(f, 'extension/' + str(f.relative_to(ROOT)))
     for f in sorted((ROOT / 'assets/material-icon-theme').rglob('*')):
         if f.is_file():
             z.write(f, 'extension/' + str(f.relative_to(ROOT)))

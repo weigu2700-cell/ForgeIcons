@@ -8,8 +8,8 @@ import json
 from language_logos import artwork
 ROOT = Path(__file__).resolve().parents[1]
 BOUNDS = json.loads((ROOT/'scripts/logo-bounds.json').read_text())
-SOURCES = {n:n for n in ['docker','go','java','kotlin','swift','c','typescript','javascript','react','vue','dart','flutter','vite','svelte','html','css','scss','npm','pnpm','yarn','webpack','eslint','astro','angular','uv','ruff','poetry','pytest']}
-SOURCES.update({'rust':'ferris','cpp':'cplusplus','csharp':'csharp','nuxt':'nuxtjs','next':'nextjs','tailwind':'tailwindcss','react-ts':'react','vue-index':'vue','declaration':'typescript','tsconfig':'typescript'})
+SOURCES = {n:n for n in ['docker','rust','go','java','kotlin','swift','c','typescript','javascript','react','vue','dart','flutter','vite','svelte','html','css','scss','npm','pnpm','yarn','webpack','eslint','astro','angular','uv','ruff','poetry','pytest']}
+SOURCES.update({'cpp':'cplusplus','csharp':'csharp','nuxt':'nuxtjs','next':'nextjs','tailwind':'tailwindcss','react-ts':'react','vue-index':'vue','declaration':'typescript','tsconfig':'typescript'})
 CUSTOM = {
  'yaml': '<rect x="0" y="2" width="6" height="5" rx="1" fill="#CB9CB3"/><rect x="10" y="3" width="14" height="3" rx="1" fill="#A4ACB9"/><rect x="4" y="10" width="6" height="5" rx="1" fill="#CB9CB3"/><rect x="14" y="11" width="10" height="3" rx="1" fill="#A4ACB9"/><rect x="4" y="18" width="6" height="5" rx="1" fill="#CB9CB3"/><rect x="14" y="19" width="10" height="3" rx="1" fill="#A4ACB9"/>',
  'env': '<path fill="#75C6A3" fill-rule="evenodd" d="M9 0a9 9 0 1 0 6.8 14.9L20 19v3h4v-6l-6.1-6.1A9 9 0 0 0 9 0Zm-2 5a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/>',
@@ -56,6 +56,8 @@ def render(name, fit, shape, letters, letter_bounds):
     if name in SOURCES and name not in CUSTOM:
         source=SOURCES[name]
         body=artwork(source)
+        if source == 'rust':
+            body = f'<g fill="#FFFFFF">{body}</g>'
         # Replace the outer tile contour only. Keep all letter paths, paint
         # and fit transforms intact, including the separate TS variants.
         if name == 'typescript':

@@ -58,6 +58,16 @@ Not the Forge extension's product/plugin icon. Unmodified geometry and colors.
 https://kotlinfoundation.org/guidelines/
 https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin-logos.zip
 
+Rust logo © Rust Foundation, licensed under CC BY 4.0.
+https://github.com/rust-lang/rust-artwork/blob/master/logo/rust-logo-single-path.svg
+https://creativecommons.org/licenses/by/4.0/
+https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/
+Uniformly scaled with transparent padding and black or white fill for contrast.
+Rust and the Rust logo are trademarks of the Rust Foundation. Used to identify
+Rust files only. No affiliation with or endorsement by the Rust Foundation
+or the Rust Project is implied.
+
+Archived source only, unused in the theme:
 Ferris the Rustacean (Flat), by Karen Rustad Tölva. The author waives copyright
 and related or neighboring rights to Ferris to the extent possible under law.
 https://rustacean.net/

@@ -14,6 +14,12 @@
       "sha256": "d8028c48b8e1d20a6ebe7c19354dd1b48945e8721316cbacfd763bdc8decd7c2"
     },
     {
+      "file": "logos/rust.svg",
+      "source": "https://raw.githubusercontent.com/rust-lang/rust-artwork/master/logo/rust-logo-single-path.svg",
+      "terms": "Rust Foundation, CC BY 4.0. Trademark policy https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/",
+      "sha256": "840941e53f1f3ae8acbdbf41df54f02f8da55ce6bdb08ce68c9ceb11263fe3b3"
+    },
+    {
       "file": "logos/ferris.svg",
       "source": "https://rustacean.net/assets/rustacean-flat-noshadow.svg",
       "terms": "Author public-domain dedication",

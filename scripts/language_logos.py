@@ -60,5 +60,4 @@ def artwork(name):
 LOGOS = {
     'python': {'bounds': (0, 0, 111.161356, 134.668107), 'color': '#24303D'},
     'kotlin': {'bounds': (0, 0, 48, 48), 'color': '#2D263C'},
-    'rust': {'source': 'ferris', 'bounds': (42.5, 40.75, 1115, 734.75), 'color': '#352A25'},
 }

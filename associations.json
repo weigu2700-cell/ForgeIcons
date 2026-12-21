@@ -67959,6 +67959,8 @@
       "docker-compose.yaml": "file-docker-light",
       "compose.yaml": "file-docker-light",
       "compose.yml": "file-docker-light",
+      "cargo.toml": "file-rust-light",
+      "cargo.lock": "file-rust-light",
       "ruff.toml": "file-ruff-light",
       ".ruff.toml": "file-ruff-light",
       "agents.md": "file-ai-agent-light",
@@ -67978,6 +67980,7 @@
     "fileExtensions": {
       "astro": "file-astro-light",
       "dockerfile": "file-docker-light",
+      "rs": "file-rust-light",
       "agent.md": "file-ai-agent-light",
       "agent.json": "file-ai-agent-light",
       "agent.yaml": "file-ai-agent-light",
@@ -67985,7 +67988,8 @@
     },
     "languageIds": {
       "astro": "file-astro-light",
-      "dockerfile": "file-docker-light"
+      "dockerfile": "file-docker-light",
+      "rust": "file-rust-light"
     }
   }
 }

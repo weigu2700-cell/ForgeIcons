@@ -640,6 +640,7 @@ for name, color in [('blue', '#70A8D8'), ('yellow', '#D9B76E')]:
 # Contrast variants retain the same geometry and transparent canvas.
 for name, swaps in {'ai-agent': {'#A387EF':'#684CBF'},
                     'docker': {'#fffdfa':'#101010'},
+                    'rust': {'#FFFFFF':'#000000'},
                     'astro': {'#F4F5FA':'#000014','#DCE3F0':'#150426'},
                     'ruff': {'#D7FF64':'#526A00'},
                     'pnpm': {'#A4ACB8':'#4E4E4E'},
@@ -708,7 +709,7 @@ for name, _, _, aliases in FOLDERS:
     assign(base['folderNamesExpanded'], aliases, 'folder-' + name + '-open')
 
 # Native light overrides cover every exact name and extension, including configs.
-light_names = {'file-'+n for n in ['astro','ruff','pnpm','nuxt','ai-agent','docker']}
+light_names = {'file-'+n for n in ['astro','ruff','pnpm','nuxt','ai-agent','docker','rust']}
 base['light'] = {field: {alias: icon+'-light' for alias,icon in base[field].items()
                         if icon in light_names}
                  for field in ['fileNames','fileExtensions','languageIds']}
@@ -775,6 +776,11 @@ for name, _, _, exts, names, langs in FILES:
                         normal[variant].setdefault(field, {})[alias] = icon + '-light'
                         normal['iconDefinitions'][icon + '-light'] = definitions[icon + '-light']
         normal['iconDefinitions'][icon] = definitions[icon]
+# Material also assigns the Rust mark to .ron outside Forge's aliases.
+for field in ('fileNames', 'fileExtensions', 'languageIds'):
+    for alias, icon in normal[field].items():
+        if icon == 'rust':
+            normal['light'].setdefault(field, {})[alias] = 'file-rust-light'
 normal['fileNames']['.env'] = 'tune'
 for stage in env_stages:
     normal['fileNames']['.env.' + stage] = 'tune'
@@ -938,6 +944,7 @@ package = {
         'icons', 'frontend', 'erp', 'vue', 'react', 'arkts', 'flutter',
     ],
     'license': 'SEE LICENSE IN THIRD-PARTY-NOTICES.txt',
+    'icon': 'assets/brand/logo.png',
     'contributes': {
         'themes': [{'label':'Forge One Dark Refined','uiTheme':'vs-dark','path':'./themes/forge-one-dark-refined-color-theme.json'},
                    {'label':LIGHT_NAME,'uiTheme':'vs','path':'./themes/'+LIGHT_THEME},
